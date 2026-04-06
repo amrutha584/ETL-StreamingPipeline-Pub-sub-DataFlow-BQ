@@ -9,3 +9,18 @@ Later, a Python producer script was developed to simulate continuous data stream
 (data_gen.py file and used employee_data.csv file )
 
 As the producer sends data, the Dataflow job processes the messages in real time and inserts them into BigQuery, where the data can be queried and validated.
+
+
+**🧱 Tech Stack**
+Pub/Sub — message ingestion
+Cloud Dataflow — streaming pipeline
+BigQuery — data storage
+Python — data producer
+
+
+CSV Data → Python Producer → Pub/Sub Topic → Dataflow Job → BigQuery Table
+
+Real-time data ingestion using Pub/Sub
+Continuous streaming simulated using Python with time intervals
+Dataflow processes incoming messages and writes to BigQuery
+Verified data flow by querying BigQuery output
